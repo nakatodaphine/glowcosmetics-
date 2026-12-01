@@ -1,0 +1,30 @@
+h2,h3{
+  color:maroon;
+  text-align:left;
+  font-size:30px;
+  font-family:Arial;
+}
+body {
+  color:black;
+  text-align:left;
+  font-size:18px;
+  font-family:Algerian;
+  background-color:#A99B7A;
+  background-image: url('Rose.jpg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  background-size: 400px;
+}
+  
+
+h1 {
+  color:maroon;
+  text-align:center;
+  font-size:35px;
+  font-family:Arial black;
+}
+
+
+
+
